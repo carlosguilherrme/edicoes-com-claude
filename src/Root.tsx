@@ -6,6 +6,7 @@ import {SemanaNeon, TOTAL as TOTAL_NEON} from './videos/neon/SemanaNeon';
 import {ModelosGibi, TOTAL as TOTAL_GIBI} from './videos/quadrinhos/ModelosGibi';
 import {JogoIa, TOTAL as TOTAL_JOGO} from './videos/pixel-art/JogoIa';
 import {CadernoProposta, TOTAL as TOTAL_CADERNO} from './videos/caderno/CadernoProposta';
+import {TarefasIa, TOTAL as TOTAL_LISTA} from './videos/lista-efeitos/TarefasIa';
 
 const FPS = 30;
 
@@ -19,6 +20,7 @@ export const RemotionRoot: React.FC = () => (
       <Composition id="Quadrinhos" component={ModelosGibi} width={1080} height={1920} fps={FPS} durationInFrames={TOTAL_GIBI} />
       <Composition id="PixelArt" component={JogoIa} width={1080} height={1920} fps={FPS} durationInFrames={TOTAL_JOGO} />
       <Composition id="Caderno" component={CadernoProposta} width={1080} height={1920} fps={FPS} durationInFrames={TOTAL_CADERNO} />
+      <Composition id="ListaEfeitos" component={TarefasIa} width={1080} height={1920} fps={FPS} durationInFrames={TOTAL_LISTA} />
     </Folder>
   </>
 );
